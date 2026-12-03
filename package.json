@@ -1,0 +1,10 @@
+{
+  "name": "veilstrike",
+  "version": "20.0.1",
+  "private": true,
+  "type": "module",
+  "description": "Local verification harness only. The shipped game has no build step and no npm dependencies.",
+  "scripts": {
+    "test": "node --no-warnings --experimental-loader ./tests/three-loader.mjs --test tests/*.test.mjs"
+  }
+}

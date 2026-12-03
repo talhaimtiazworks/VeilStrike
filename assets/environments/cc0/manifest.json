@@ -1,0 +1,176 @@
+{
+  "pack": "vs_tactical_props.glb",
+  "sha256": "26442280a5d4c3bb3a84fa47df4ffca27c465bbb58b34775952097c34294b9e0",
+  "assets": [
+    {
+      "id": "ammo_box",
+      "name": "Ammo Box",
+      "authors": "DanKit",
+      "url": "https://polyhaven.com/a/ammo_box",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 4382,
+      "packed_tris": 1029,
+      "dims_m": [
+        0.087,
+        0.177,
+        0.258
+      ],
+      "gltf_sha256": "05dd0a1f2a09d170c1274e7d28d001177920d5c325de6c7460f10d4f314b5638",
+      "bin_sha256": "7f7211c643fe5fc4e7ec033e644e4fdea18188e15bc55a27972b72e6ff7e1d03",
+      "diff_sha256": "6a21a1ca96526f97bd05b52808986152d3266a056d1dbe90204bf191697f0f56"
+    },
+    {
+      "id": "old_military_crate",
+      "name": "Old Military Crate",
+      "authors": "Jack Mava",
+      "url": "https://polyhaven.com/a/old_military_crate",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 20952,
+      "packed_tris": 1025,
+      "dims_m": [
+        1.815,
+        0.301,
+        0.976
+      ],
+      "gltf_sha256": "ef4b69dca61542c4d724c4807233161129150220695742b5137ed65d8d2e1f24",
+      "bin_sha256": "80eb5ad690aaa6f4f401df0f8e323666bf8f3f9943c7cb703eb37002f5084ce1",
+      "diff_sha256": "9e74a72787364fee09a450e442db97a687d237051e98f8ed709af516434e895d"
+    },
+    {
+      "id": "concrete_road_barrier_02",
+      "name": "Concrete Road Barrier 02",
+      "authors": "Amal Kumar",
+      "url": "https://polyhaven.com/a/concrete_road_barrier_02",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 23822,
+      "packed_tris": 1303,
+      "dims_m": [
+        1.565,
+        1.112,
+        0.442
+      ],
+      "gltf_sha256": "52d13b5105ce861db5dd1413a1a924ad5594dee5a8eb37dbe1a9df441fcd7caf",
+      "bin_sha256": "254ee05467733e224e127dc76e019e5b5211c0da4248fa3fc75117ec005d7c90",
+      "diff_sha256": "9329260ebfc8632a5d47d9b344ab6f916e26604e73ebd2c495fee544df4bdefa"
+    },
+    {
+      "id": "barrel_03",
+      "name": "Barrel 03",
+      "authors": "Serhii Khromov",
+      "url": "https://polyhaven.com/a/barrel_03",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 1473,
+      "packed_tris": 973,
+      "dims_m": [
+        0.634,
+        0.93,
+        0.639
+      ],
+      "gltf_sha256": "80e2faf48b7423bb522b573e459d99c5656a16763285ec8268e957fc7d41f9b8",
+      "bin_sha256": "10f3202e9ac9acf8dd896f1562c64db58311ffef89efb402d8433e03ad486427",
+      "diff_sha256": "62feb27dfa9a0daf3f323fdc1ddc2d8e4a5996cf2c72fe50197b55c2b9cba7f3"
+    },
+    {
+      "id": "metal_jerrycan_green",
+      "name": "Metal Jerrycan Green",
+      "authors": "Ulan Cabanilla",
+      "url": "https://polyhaven.com/a/metal_jerrycan_green",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 9636,
+      "packed_tris": 1062,
+      "dims_m": [
+        0.36,
+        0.5,
+        0.171
+      ],
+      "gltf_sha256": "7c63c43f9042a08fff0cec69d1d954d029cc10d2546ba63072fcf719d5db49c5",
+      "bin_sha256": "386534027d20514402c05d68115f4bff7b466db0b02022f9ab51ac6a576bb3fa",
+      "diff_sha256": "422b63d79fd360a5d016b75ae110917da64ce682c9e1e97c73ac441a000652e9"
+    },
+    {
+      "id": "metal_office_desk",
+      "name": "Metal Office Desk",
+      "authors": "Ulan Cabanilla",
+      "url": "https://polyhaven.com/a/metal_office_desk",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 6898,
+      "packed_tris": 1232,
+      "dims_m": [
+        2.0,
+        0.788,
+        0.947
+      ],
+      "gltf_sha256": "f07032a5ee89aacceebf10fd9fa192c22775ae81861cfb0bdb1594497179373c",
+      "bin_sha256": "65b558f41a75ad4822e31cc2a97eb34ed359199279a6bfbd650deb27cef78767",
+      "diff_sha256": "1f02e3e77e8f82a3600664c991bd45c1c187452d61e9ede4336c6f90f7fa3139"
+    },
+    {
+      "id": "covered_car",
+      "name": "Covered Car",
+      "authors": "MP",
+      "url": "https://polyhaven.com/a/covered_car",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 12592,
+      "packed_tris": 1767,
+      "dims_m": [
+        1.789,
+        1.411,
+        4.38
+      ],
+      "gltf_sha256": "80b210b08673833a8085812b9ee71286213b2af92654886e5a1a368977265aa7",
+      "bin_sha256": "dcbd7bf82d415e30d02c3e7056013b44729de7b712868b5ab9bf29f2b3b8bc57",
+      "diff_sha256": "c4616a5c7c1327e4bc127b600e59d9dcb2123f8926f1570a1ca4a068d97f4d34"
+    },
+    {
+      "id": "street_lamp_02",
+      "name": "Street Lamp 02",
+      "authors": "Josh Dean",
+      "url": "https://polyhaven.com/a/street_lamp_02",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 20338,
+      "packed_tris": 1345,
+      "dims_m": [
+        0.386,
+        1.675,
+        0.807
+      ],
+      "gltf_sha256": "3a8a42486c5dc4538a8b44aeeef502c64a1c9d0d42fa5610e37886c355337ff8",
+      "bin_sha256": "e544c04855dcf728ff2724f691f6784690b8ba3ac323a9a332e56b271ffe1d7c",
+      "diff_sha256": "19882567313dd43fef60f9fa41a4c55f81a957f9fee539e931fc36a32e386b6c"
+    },
+    {
+      "id": "portable_searchlight",
+      "name": "Portable Searchlight",
+      "authors": "Elijah Cragg",
+      "url": "https://polyhaven.com/a/portable_searchlight",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 18802,
+      "packed_tris": 1225,
+      "dims_m": [
+        0.165,
+        0.185,
+        0.253
+      ],
+      "gltf_sha256": "8c38799e55ce0c1627e0e82e99cb25ccf24feea2ac7db7681d38042ea8a1ac96",
+      "bin_sha256": "e4ac4b5f936dfb24c54edc3baeba5a71f794bdf83482e6d78e3317db0ea271f0",
+      "diff_sha256": "48d1d9789293d65c027f26ee557e3b7dadf1c209e3efeedbe6f8933c54d54ec7"
+    },
+    {
+      "id": "utility_box_01",
+      "name": "Utility Box 01",
+      "authors": "James Ray Cock",
+      "url": "https://polyhaven.com/a/utility_box_01",
+      "license": "CC0 1.0 Universal (Public Domain)",
+      "orig_tris": 4404,
+      "packed_tris": 926,
+      "dims_m": [
+        0.52,
+        1.12,
+        0.432
+      ],
+      "gltf_sha256": "5b9f8c45f2640c9dd831dc3450529e45b24c987208ddcf73010fe717ce8c454e",
+      "bin_sha256": "e4249eb754d7802154eed36bb12070dc24c90fc331f355d60ef7570d61fc0f5c",
+      "diff_sha256": "6a703a4cdf20c3fc3d0400fa815e5a1834836c96c207bdb57ba9e4a5db3a5532"
+    }
+  ]
+}

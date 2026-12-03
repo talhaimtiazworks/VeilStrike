@@ -1,0 +1,110 @@
+VEILSTRIKE — OFFLINE BUILD PACKAGE
+==================================
+
+Version            : 20.0.1  (service-worker cache tag: v20.0.1-polish-20261123-4)
+Packaged           : 2026-11-23  ·  build r2 (supersedes the first Phase-4 package)
+Source revision    : ecfaaeb (dirty worktree: Phases 1-4 uncommitted — nothing was
+                     committed, pushed or deployed to produce this package)
+Contents           : complete static build — no build step, no npm dependencies,
+                     no network calls at runtime.
+
+WHAT CHANGED IN BUILD r2
+------------------------
+Exactly two files differ from the first package (veilstrike-20.0.1-phase4.zip):
+
+  js/game.js                                adaptive-resolution cadence fix
+                                            (frame loop: the 1.6 s step clock now
+                                            accumulates real elapsed time instead of
+                                            the 50 ms-clamped simulation delta)
+  docs/polish/PHASE4_COMPLETION_REPORT.md   new §17: performance investigation
+                                            (method, attribution, before/after,
+                                            limitations) + §12 cross-reference
+
+Nothing else changed: no gameplay, no visuals, no audio, no HUD, no tactical map,
+no CSS, no asset, no test, no script. The 13 protected files are byte-identical to
+the baseline commit (verified below against the git blobs, not just against the
+previous package).
+
+HOW TO RUN
+----------
+Serve this folder over HTTP from its root (file:// will not work: ES modules and
+the service worker need an http(s) origin):
+
+    python3 -m http.server 8000 --bind 0.0.0.0
+    # then open http://localhost:8000/
+
+Any static host works (_headers / vercel.json carry the recommended headers).
+
+WHAT IS IN THE BOX
+------------------
+index.html            application shell (all screens)
+style.css             root stylesheet
+css/                  5 stylesheets (base, menu, hud, touch, shell)
+js/                   70 ES modules (game, world, HUD, audio, tactical map, …)
+assets/               25 local assets (three.js, textures, imagery) — 7.3 MB
+sw.js                 offline service worker (precaches every runtime module)
+manifest.webmanifest  PWA manifest
+_headers, vercel.json hosting configuration
+tests/                the 59-test suite (optional; needs Node 20+)
+scripts/              local launch helpers (optional)
+docs/polish/          Phase 4 assessment + completion report (read-only docs)
+.nojekyll             GitHub Pages marker
+
+VERIFIED BEFORE PACKAGING (build r2)
+------------------------------------
+* npm test (working tree) ................. 59 / 59 pass, 0 fail
+* npm test (staged package folder) ........ 59 / 59 pass, 0 fail
+* npm test (extracted ZIP, clean dir) ..... 59 / 59 pass, 0 fail
+* 13 protected files ...................... byte-identical to git HEAD blobs
+                                            (index.html, weapons.js, ammo.js,
+                                            enemies.js, world.js, campaign-maps.js,
+                                            campaign-data.js, player.js, playerbody.js,
+                                            physics.js, vehicles.js, USER_TEST_README.md,
+                                            README_OFFLINE_INSTALL.md)
+* Preservation tests ...................... not weakened (assertions only tightened)
+* Runtime smoke, working tree ............. 0 page errors, 0 console errors,
+                                            0 failed requests, 0 non-200 responses
+* Runtime smoke, staged package (:8010) ... 0 page errors, 0 console errors,
+                                            0 failed requests; the only non-200 is
+                                            "206 Partial Content" for the streamed
+                                            music range request (expected)
+* Runtime smoke, extracted ZIP ............ 0 page errors, 0 console errors,
+                                            0 failed requests, all assets 200/206
+* Assets fetched at runtime ............... 80 requests, all HTTP 200
+* Screens navigated ....................... missions, loadout, intel, awards, stats,
+                                            credits, settings — all render 1280x720
+* Gameplay ................................ audio context running, master chain
+                                            (master→limiter→safetyClip→suppFilter→finalClamp)
+                                            intact, clamp max 0.891, HUD modules
+                                            present, tactical map opens (local box)
+* Mobile 390x844 .......................... no horizontal overflow, drawer present
+* Audio peak protection ................... hard ceiling 0.891 (−1.0 dBFS);
+                                            overload cases 0 clipped samples
+* Adaptive-resolution fix, measured ....... first resolution step-down at 126.3 s
+                                            before, 10.6 s after (rig at ~7 s/frame);
+                                            at 60 fps behaviour is unchanged
+
+SCOPE OF THE CLAIMS
+-------------------
+Levels, clipping counts, geometry, navigation and main-thread timings are measured
+on a headless software rasteriser (ANGLE/SwiftShader, 2 vCPU). No hardware FPS, GPU
+timing, driver or real-device performance claim is made anywhere in this build's
+documentation, and the audio work makes no subjective sound-quality claim.
+
+The reported "frequent hangs / freezes" were investigated (report §17) and were NOT
+reproduced as a defect in the game's code: in this rig the multi-second frames
+survive removal of the WebGL render call, the HUD update and the full-viewport CSS
+overlays, and vanish at a mobile-sized viewport with identical code. They are not
+claimed as fixed. The one confirmed defect found (adaptive-resolution cadence, above)
+is fixed and was verified before/after.
+
+CHECKSUMS
+---------
+SHA256SUMS-2026-11-23-r2.txt covers every other file in this package (129 entries,
+`sha256sum -c` clean). It supersedes SHA256SUMS-2026-11-23.txt from build r1.
+The historical SHA256SUMS_V18.2.0.txt / SHA256SUMS_V19.0.0-A.txt manifests are not
+included: they describe earlier releases and would be misleading here.
+
+Phase 4 defects still open and documented: S-5 (high-contrast mode does not reach
+the canvas-drawn tactical map) — see docs/polish/PHASE4_COMPLETION_REPORT.md §9, §16.4.
+Long-session (hours) stability is still not exercised.
